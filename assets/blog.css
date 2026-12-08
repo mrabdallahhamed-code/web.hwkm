@@ -36,7 +36,7 @@ nav{position:sticky;top:0;z-index:1000;background:rgba(13,36,71,0.97);backdrop-f
 .article-body{padding-bottom:3rem}
 .article-body h2{font-size:1.5rem;font-weight:800;color:var(--dark);margin:2.2rem 0 1rem}
 .article-body h3{font-size:1.2rem;font-weight:700;color:var(--blue2);margin:1.8rem 0 .8rem}
-.article-body p{font-size:1.02rem;color:#2c2c3d;margin-bottom:1.1rem;text-align:justify;text-align-last:right}
+.article-body p{font-size:1.02rem;color:#2c2c3d;margin-bottom:1.1rem;text-align:start}
 .article-body ul,.article-body ol{margin:0 0 1.1rem 0;padding-right:1.4rem}
 .article-body li{font-size:1.02rem;color:#2c2c3d;margin-bottom:.5rem}
 .article-body strong{color:var(--dark);font-weight:800}
