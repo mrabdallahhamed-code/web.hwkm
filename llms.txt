@@ -7,7 +7,7 @@ HWKM (حوكم) is a Saudi-built, all-in-one Governance, Risk and Compliance (GR
 ## معلومات أساسية / Key facts
 - الاسم / Name: حوكم (HWKM)
 - الموقع التعريفي / Marketing website: https://hwkm.net/
-- منصة العملاء / Client platform: https://hwkm.net/ (تسجيل ودخول / sign-up and login)
+- منصة العملاء / Client platform: https://gov.hwkm.net/ (تسجيل ودخول / sign-up and login)
 - الدولة / Country: المملكة العربية السعودية (Saudi Arabia)، الرياض
 - البريد / Email: info@hwkm.net
 - الهاتف / Phone: +966509015864 (WhatsApp)
