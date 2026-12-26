@@ -101,7 +101,32 @@ html[dir=rtl] nav .nav-links{left:auto;right:0;transform:translateX(100%)}
 nav .nav-links.open{transform:translateX(0)!important}
 nav .nav-links li,nav .nav-links li:not(.nav-cta-li){display:block!important;width:100%}
 nav .nav-links a{display:block;width:100%;padding:.85rem 0;font-size:1rem;border-bottom:1px solid rgba(255,255,255,.1)}
-nav .nav-links a.nav-cta{margin-top:1rem;text-align:center;border-bottom:0}}</style></head>
+nav .nav-links a.nav-cta{margin-top:1rem;text-align:center;border-bottom:0}}</style><style id="lpx">/* entities selector */
+.en2{background:#fff;border:1px solid #e3eaf5;border-radius:28px;padding:1.8rem;box-shadow:0 14px 40px rgba(13,36,71,.06)}
+.en-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.en-tab{font:inherit;cursor:pointer;padding:.65rem 1.15rem;border-radius:999px;border:1.5px solid #d5deee;background:#fff;color:var(--dark);font-weight:700;font-size:.95rem;transition:all .2s}
+.en-tab:hover{border-color:var(--gold)}.en-tab.on{background:var(--dark);border-color:var(--dark);color:#fff}
+.en-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.en-f{display:flex;align-items:center;gap:.8rem;padding:.95rem 1.1rem;border-radius:16px;background:#f6f8fc;color:#9aa8c0;font-weight:700;transition:all .3s}
+.en-f i{flex:0 0 24px;height:24px;border-radius:50%;border:2px solid #cdd6e6;position:relative}
+.en-f.on{background:#fbf6e4;color:var(--dark)}
+.en-f.on i{background:var(--gold);border-color:var(--gold)}
+.en-f.on i::after{content:"";position:absolute;left:7px;top:3px;width:6px;height:11px;border:solid #fff;border-width:0 2.4px 2.4px 0;transform:rotate(45deg)}
+.en-f em{margin-inline-start:auto;font-style:normal;font-size:.74rem;font-weight:800;color:#8A6A22;background:#fff;border:1px solid #e4d393;border-radius:999px;padding:.12rem .6rem;white-space:nowrap;opacity:0}
+.en-f.on em{opacity:1}
+.en-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid #e8eef8}
+.en-note{color:#6a7a96;font-size:.9rem}.ent-link2{color:#8A6A22;font-weight:800;text-decoration:none}.ent-link2:hover{text-decoration:underline}
+@media(max-width:900px){.en-grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.en-grid{grid-template-columns:1fr}.en2{padding:1.2rem}}.ent-det{background:#fff;border:1px solid #e3eaf5;border-radius:20px;padding:0 1.6rem;margin-bottom:1.3rem}.ent-det summary{cursor:pointer;padding:1.1rem 0;font-weight:900;color:var(--dark)}.ent-det .lp-sec{border:0;padding:.6rem 0;margin:0}.ent-det[open]{border-color:#d9c27a}
+.lp-hero{padding:150px 1.5rem 80px;position:relative;overflow:hidden}.lp-hero::after{content:"";position:absolute;width:460px;height:460px;inset-inline-end:-120px;top:-100px;background:radial-gradient(circle,rgba(212,175,55,.2),transparent 68%)}.lp-hero-inner{position:relative;z-index:1}.lp-hero h1{font-size:clamp(2rem,4.4vw,3.1rem)}
+main{max-width:1100px!important;padding:56px 1.5rem!important}
+.lp-sec{background:#fff;border:1px solid #e3eaf5;border-radius:24px;padding:1.8rem 2rem;margin-bottom:1.3rem}
+.lp-sec.lp-cta-box{background:linear-gradient(120deg,#0A1B38,#14325f);border:0}
+.lp-sec h2{font-size:1.5rem}
+.lp-list li{border-bottom:0;background:#f6f8fc;border-radius:12px;margin-bottom:.5rem;padding:.8rem 2.6rem .8rem 1rem}
+.lp-list li::before{right:.9rem;top:.8rem}
+.lp-faq details{background:#f6f8fc;border:1px solid #e3eaf5}.lp-faq details[open]{border-color:#d9c27a;background:#fff}
+@media(max-width:600px){.lp-sec{padding:1.2rem}}
+</style></head>
 <body>
 <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
 <nav>
@@ -128,23 +153,19 @@ nav .nav-links a.nav-cta{margin-top:1rem;text-align:center;border-bottom:0}}</st
 <div class="lp-tag">من نخدم</div>
 <p>تختلف احتياجات الشركة المساهمة المدرجة عن احتياجات المؤسسة الفردية، ولذلك تعرض حوكم لكل كيان الخدمات والصفحات المناسبة له، مع صلاحيات تحدد لكل مستخدم ما يراه وما يعدّله. هذه نظرة سريعة على ما نقدمه لكل كيان.</p>
 </section>
-<section class="lp-sec">
+<section class="lp-sec" style="background:none;border:0;padding:0"><div class="en2"><div class="en-tabs" role="tablist"><button type="button" role="tab" class="en-tab" aria-selected="false" data-i="0">مؤسسة فردية</button><button type="button" role="tab" class="en-tab" aria-selected="false" data-i="1">محدودة بمالك واحد</button><button type="button" role="tab" class="en-tab" aria-selected="false" data-i="2">محدودة بعدة شركاء</button><button type="button" role="tab" class="en-tab on" aria-selected="true" data-i="3">مساهمة غير مدرجة</button><button type="button" role="tab" class="en-tab" aria-selected="false" data-i="4">مساهمة مدرجة</button></div><ul class="en-grid"><li class="en-f on"><i aria-hidden="true"></i><span>هيكل الحوكمة والصلاحيات</span></li><li class="en-f"><i aria-hidden="true"></i><span>سجل قرارات المالك</span></li><li class="en-f on"><i aria-hidden="true"></i><span>اجتماعات المجلس واللجان</span></li><li class="en-f on"><i aria-hidden="true"></i><span>الجمعيات العامة</span></li><li class="en-f on"><i aria-hidden="true"></i><span>التصويت الإلكتروني</span></li><li class="en-f on"><i aria-hidden="true"></i><span>التوقيع الإلكتروني</span></li><li class="en-f"><i aria-hidden="true"></i><span>الإفصاحات (إعلانات تداول)</span></li><li class="en-f on"><i aria-hidden="true"></i><span>الامتثال</span></li><li class="en-f on"><i aria-hidden="true"></i><span>المخاطر والتدقيق الداخلي</span><em>وحدة إضافية</em></li></ul><div class="en-foot"><span class="en-note">تختلف الخدمات الظاهرة حسب نوع الكيان، وتُحدَّد عند إنشاء الحساب. للشركات المدرجة يتم التصويت عبر تداول.</span></div></div><script>(function(){var M=[[1, 1, 0, 0, 0, 1, 0, 1, 2], [1, 1, 0, 0, 0, 1, 0, 1, 2], [1, 1, 1, 0, 1, 1, 0, 1, 2], [1, 0, 1, 1, 1, 1, 0, 1, 2], [1, 0, 1, 0, 0, 1, 1, 1, 2]],root=document.querySelector(".en2");var tabs=root.querySelectorAll(".en-tab"),fs=root.querySelectorAll(".en-f");function sel(i){tabs.forEach(function(b,k){b.classList.toggle("on",k==i);b.setAttribute("aria-selected",k==i?"true":"false")});fs.forEach(function(f,j){f.classList.toggle("on",!!M[i][j])})}tabs.forEach(function(b){b.addEventListener("click",function(){sel(+b.dataset.i)})})})();</script></section><details class="ent-det"><summary>التفاصيل النصية لكل كيان</summary><section class="lp-sec">
 <h2>الشركات المساهمة المدرجة</h2>
 <ul class="lp-list"><li>الحوكمة المؤسسية وهيكل المجلس واللجان</li><li>اجتماعات المجلس واللجان والمحاضر</li><li>الإفصاحات للشركات المدرجة (إعلانات تداول): ٨٦ نوع إعلان جاهز الصياغة</li><li>الامتثال والتوقيع الإلكتروني</li><li>التدقيق الداخلي وإدارة المخاطر (وحدات إضافية)</li></ul>
-</section>
-<section class="lp-sec">
+</section><section class="lp-sec">
 <h2>الشركات المساهمة غير المدرجة</h2>
 <ul class="lp-list"><li>الحوكمة المؤسسية وهيكل المجلس واللجان</li><li>اجتماعات المجلس واللجان والمحاضر</li><li>الجمعيات العامة والتصويت الإلكتروني</li><li>الامتثال والتوقيع الإلكتروني</li><li>التدقيق الداخلي وإدارة المخاطر (وحدات إضافية)</li></ul>
-</section>
-<section class="lp-sec">
+</section><section class="lp-sec">
 <h2>الشركات ذات المسؤولية المحدودة</h2>
 <ul class="lp-list"><li>سواء كانت شركتك ذات مسؤولية محدودة بشخص واحد أو بعدة شركاء، فإن حوكم تقدم لها الخدمات حسب نوع الملكية.</li><li>شخص واحد: الحوكمة، وسجل قرارات المالك، ومتابعة القرارات، والتوقيع الإلكتروني، والتدقيق والمخاطر، والالتزام.</li><li>عدة شركاء: كل ما سبق، مع التصويت الإلكتروني واجتماعات مجلس المديرين والشركاء.</li></ul>
-</section>
-<section class="lp-sec">
+</section><section class="lp-sec">
 <h2>المؤسسات الفردية</h2>
 <ul class="lp-list"><li>تنظيم الحوكمة الداخلية</li><li>سجل قرارات المالك</li><li>التوقيع الإلكتروني للقرارات</li><li>متابعة المخاطر والتدقيق (وحدات إضافية)</li><li>الالتزام</li></ul>
-</section>
-<section class="lp-sec"><p><em>تختلف الخدمات الظاهرة حسب نوع الكيان، وتُحدَّد عند إنشاء الحساب.</em></p></section>
+</section></details>
 <section class="lp-sec"><h2>لماذا تختلف الحوكمة من كيان لآخر؟</h2><p>تختلف متطلبات الحوكمة بحسب نوع الكيان: فالشركة المساهمة المدرجة تخضع لإشراف هيئة السوق المالية ولمتطلبات الإفصاح، والشركة المساهمة غير المدرجة تعتمد على الجمعيات العامة والمجلس واللجان، والشركة ذات المسؤولية المحدودة تعتمد على قرارات الملاك أو الشركاء، والمؤسسة الفردية يديرها مالك واحد.</p><p>وهذا الاختلاف ينعكس على ما تحتاجه كل شركة من أدوات، ولذلك تعرض حوكم لكل كيان الصفحات والوحدات المناسبة له وتخفي ما لا يخصه.</p></section>
 <section class="lp-sec"><h2>كيف تعرف ما يناسب كيانك؟</h2><ul class="lp-list"><li><strong>مدرجة في تداول:</strong> اجتماعات المجلس واللجان، والإفصاحات (إعلانات تداول)، والامتثال، والتوقيع الإلكتروني.</li><li><strong>مساهمة غير مدرجة:</strong> المجلس واللجان، والجمعيات العامة والتصويت الإلكتروني، والامتثال، والتوقيع.</li><li><strong>ذات مسؤولية محدودة بمالك واحد:</strong> سجل قرارات المالك ومتابعتها، والتوقيع، والتدقيق والمخاطر، والالتزام.</li><li><strong>ذات مسؤولية محدودة بعدة شركاء:</strong> ما سبق مع التصويت الإلكتروني واجتماعات مجلس المديرين والشركاء.</li><li><strong>مؤسسة فردية:</strong> تنظيم الحوكمة الداخلية، وسجل قرارات المالك، والتوقيع الإلكتروني للقرارات.</li></ul></section>
 <section class="lp-sec"><h2>ماذا يتغير داخل المنصة بحسب الكيان؟</h2><p>تتحدد الصفحات والوحدات التي تظهر لك عند إنشاء الحساب بحسب نوع كيانك، ولكل مستخدم صلاحيات تحدد ما يراه وما يعدّله بحسب دوره. وتتوفر التدقيق الداخلي وإدارة المخاطر كوحدات إضافية. وللتعرف على الباقة الأنسب لكيانك يمكنك الاطلاع على صفحة الباقات أو طلب عرض سعر عبر واتساب.</p></section>
