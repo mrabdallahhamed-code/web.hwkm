@@ -623,6 +623,16 @@ section.why{padding:88px 0;background:#f6f8fc}
 .ba-cta{margin-top:1.6rem;text-align:center}
 .ba-cta a{display:inline-flex;background:var(--gold);color:var(--dark);font-weight:800;text-decoration:none;padding:.85rem 1.8rem;border-radius:12px}.ba-cta a:hover{background:var(--gold2)}
 @media(max-width:900px){.tr-strip .container{grid-template-columns:1fr 1fr}.tr-i:nth-child(3){border-inline-start:0}.tr-i{border-top:1px solid #e3eaf5}.lc-steps,.ba-grid{grid-template-columns:1fr}}
+/* بطاقات واجهة عائمة فوق لقطة المنصة (أسلوب المنصات العالمية) */
+.hero-title span:first-child{color:#fff}
+.hv{position:relative}
+.hv-c{position:absolute;z-index:3;background:#fff;color:#0D2447;border-radius:16px;padding:.7rem 1rem;display:flex;align-items:center;gap:.7rem;box-shadow:0 18px 40px rgba(5,15,35,.35);min-width:190px;animation:hvf 6s ease-in-out infinite}
+.hv-c i{flex:0 0 36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#0D2447,#1e4d8c);color:#D4AF37}
+.hv-c b{display:block;font-size:.86rem;font-weight:900;line-height:1.4}.hv-c small{display:block;font-size:.76rem;color:#5b6b85;font-weight:600;line-height:1.5}
+.hv-c1{top:8%;inset-inline-start:-6%}.hv-c2{bottom:10%;inset-inline-end:-5%;animation-delay:-2s}.hv-c2 i{background:#e8f6ee;color:#1f9d63}.hv-c3{bottom:34%;inset-inline-start:-8%;animation-delay:-4s}.hv-c3 i{background:#fdf1dc;color:#c78a12}
+@keyframes hvf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.hv-c{animation:none}}
+@media(max-width:900px){.hv-c{min-width:0;padding:.5rem .7rem}.hv-c3{display:none}.hv-c1{inset-inline-start:2%;top:-6%}.hv-c2{inset-inline-end:2%;bottom:-6%}.hv-c small{display:none}}
 </style>
 <script>
 /* TikTok Pixel — loads only after the visitor accepts measurement cookies */
@@ -682,10 +692,10 @@ try{ if(localStorage.getItem('hwkm_consent')==='granted') window.hwkmLoadTikTok(
 <a class="btn-s" href="https://gov.hwkm.net/?mode=signup" rel="noopener" target="_blank">اشترك في المنصة</a>
 </div>
 </div>
-<div class="hero-visual">
+<div class="hero-visual"><div class="hv"><div class="hv-c hv-c1" aria-hidden="true"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg></i><div><b>اجتماع مجلس الإدارة</b><small>جدول الأعمال جاهز والدعوات أُرسلت</small></div></div><div class="hv-c hv-c2" aria-hidden="true"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><b>محضر الاجتماع</b><small>وُقّع إلكترونيًا</small></div></div><div class="hv-c hv-c3" aria-hidden="true"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16v-5a6 6 0 10-12 0v5l-2 2h16l-2-2zM10 20a2 2 0 004 0"/></svg></i><div><b>تنبيه امتثال</b><small>التزام يحين موعده خلال ١٤ يومًا</small></div></div>
 <div class="hero-logo-wrap" style="overflow:hidden;padding:0;background:transparent;border:2px solid rgba(184,151,42,.4)">
 <picture><source srcset="/assets/platform-dashboard.webp?v=2" type="image/webp"><img alt="لوحة التحكم الرئيسية في منصة حوكم للحوكمة والمخاطر والامتثال" decoding="async" fetchpriority="high" height="723" src="/assets/platform-dashboard.jpg?v=2" width="1400"/></source></picture>
-</div>
+</div></div>
 </div>
 </div>
 </section>
