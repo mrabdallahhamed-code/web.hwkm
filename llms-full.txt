@@ -20,7 +20,7 @@
 - تقييم أداء أعضاء المجلس
 - تقييم فعالية الحوكمة
 
-الصفحة: https://hwkm.net/governance/
+الصفحة: https://hwkm.net/services/#governance
 
 ### إدارة اجتماعات مجلس الإدارة (Board Meeting Management)
 من الدعوة إلى التوقيع، دورة اجتماع كاملة بلا ورق ولا رسائل متفرقة. كل عضو مجلس يصله كل شيء في مكان واحد، وأنت تعرف بالضبط أين توقف كل قرار.
@@ -31,7 +31,7 @@
 - تسجيل المحاضر والقرارات
 - التصويت والتوقيع الإلكتروني
 
-الصفحة: https://hwkm.net/board-meetings/
+الصفحة: https://hwkm.net/services/#board-meetings
 
 ### إدارة اجتماعات الجمعيات العامة (General Assembly Management)
 جمعية عامة تسير بثقة من أول دعوة إلى آخر محضر — النصاب، التصويت، والتوثيق، كلها مطابقة للاشتراطات النظامية دون أن تحفظها عن ظهر قلب.
@@ -42,7 +42,7 @@
 - توثيق القرارات والمحاضر
 - الامتثال للمتطلبات النظامية
 
-الصفحة: https://hwkm.net/general-assemblies/
+الصفحة: https://hwkm.net/services/#general-assemblies
 
 ### التدقيق الداخلي (Internal Audit)
 فريق التدقيق الداخلي يخطط وينفذ ويتابع من مكان واحد — بدل ملفات إكسل متناثرة توصل للجنة المراجعة متأخرة.
@@ -53,7 +53,7 @@
 - متابعة توصيات التدقيق
 - تقارير لجنة المراجعة
 
-الصفحة: https://hwkm.net/internal-audit/
+الصفحة: https://hwkm.net/services/#internal-audit
 
 ### إدارة المخاطر (Risk Management)
 الخطر الذي لا تراه هو الأخطر. سجل حي يكشف كل خطر، يرتّبه حسب الأولوية، ويُسند لكل خطر مالكاً وحالة — فلا يُنسى.
@@ -62,7 +62,7 @@
 - سجل المخاطر المؤسسية
 - تقييم المخاطر حسب الأولوية
 
-الصفحة: https://hwkm.net/risk-management/
+الصفحة: https://hwkm.net/services/#risk-management
 
 ### الامتثال (Compliance)
 امتثال بلا مفاجآت. تنبيهات قبل المواعيد، سجل التزامات محدّث، وتقارير جاهزة — بدل أن تكتشف التزاماً فائتاً بعد فوات الأوان.
@@ -73,7 +73,7 @@
 - تنبيهات المواعيد والمتطلبات
 - تقارير الامتثال الدورية
 
-الصفحة: https://hwkm.net/compliance/
+الصفحة: https://hwkm.net/services/#compliance
 
 ### الإعلانات (Announcements)
 ٨٦ نوع إعلان جاهز الصياغة، موقّع إلكترونياً، ومجهّز للرفع على تداول خلال دقائق — لا ساعات مع المستشار القانوني لصياغة كل إعلان من الصفر.
@@ -84,7 +84,7 @@
 - توقيع إلكتروني على المستند قبل الاعتماد
 - أرشفة ومتابعة حالة كل إعلان
 
-الصفحة: https://hwkm.net/announcements/
+الصفحة: https://hwkm.net/services/#announcements
 ## مميزات حوكم
 
 ### منصة واحدة تكفي
@@ -126,7 +126,7 @@
 
 ---
 
-URL: https://hwkm.net/governance/
+URL: https://hwkm.net/services/#governance
 
 الرئيسية ← الحوكمة المؤسسية
 
@@ -206,7 +206,7 @@ URL: https://hwkm.net/governance/
 
 ---
 
-URL: https://hwkm.net/board-meetings/
+URL: https://hwkm.net/services/#board-meetings
 
 الرئيسية ← إدارة اجتماعات مجلس الإدارة
 
@@ -286,7 +286,7 @@ URL: https://hwkm.net/board-meetings/
 
 ---
 
-URL: https://hwkm.net/general-assemblies/
+URL: https://hwkm.net/services/#general-assemblies
 
 الرئيسية ← إدارة اجتماعات الجمعيات العامة
 
@@ -342,7 +342,7 @@ URL: https://hwkm.net/general-assemblies/
 
 ---
 
-URL: https://hwkm.net/internal-audit/
+URL: https://hwkm.net/services/#internal-audit
 
 الرئيسية ← التدقيق الداخلي
 
@@ -398,7 +398,7 @@ URL: https://hwkm.net/internal-audit/
 
 ---
 
-URL: https://hwkm.net/risk-management/
+URL: https://hwkm.net/services/#risk-management
 
 الرئيسية ← إدارة المخاطر المؤسسية
 
@@ -472,7 +472,7 @@ URL: https://hwkm.net/risk-management/
 
 ---
 
-URL: https://hwkm.net/compliance/
+URL: https://hwkm.net/services/#compliance
 
 الرئيسية ← الامتثال التنظيمي
 
@@ -528,7 +528,7 @@ URL: https://hwkm.net/compliance/
 
 ---
 
-URL: https://hwkm.net/announcements/
+URL: https://hwkm.net/services/#announcements
 
 الرئيسية ← الإفصاحات للشركات المدرجة (إعلانات تداول)
 
