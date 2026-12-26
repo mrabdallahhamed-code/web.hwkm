@@ -623,16 +623,6 @@ section.why{padding:88px 0;background:#f6f8fc}
 .ba-cta{margin-top:1.6rem;text-align:center}
 .ba-cta a{display:inline-flex;background:var(--gold);color:var(--dark);font-weight:800;text-decoration:none;padding:.85rem 1.8rem;border-radius:12px}.ba-cta a:hover{background:var(--gold2)}
 @media(max-width:900px){.tr-strip .container{grid-template-columns:1fr 1fr}.tr-i:nth-child(3){border-inline-start:0}.tr-i{border-top:1px solid #e3eaf5}.lc-steps,.ba-grid{grid-template-columns:1fr}}
-/* بطاقات واجهة عائمة فوق لقطة المنصة (أسلوب المنصات العالمية) */
-.hero-title span:first-child{color:#fff}
-.hv{position:relative}
-.hv-c{position:absolute;z-index:3;background:#fff;color:#0D2447;border-radius:16px;padding:.7rem 1rem;display:flex;align-items:center;gap:.7rem;box-shadow:0 18px 40px rgba(5,15,35,.35);min-width:190px;animation:hvf 6s ease-in-out infinite}
-.hv-c i{flex:0 0 36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#0D2447,#1e4d8c);color:#D4AF37}
-.hv-c b{display:block;font-size:.86rem;font-weight:900;line-height:1.4}.hv-c small{display:block;font-size:.76rem;color:#5b6b85;font-weight:600;line-height:1.5}
-.hv-c1{top:8%;inset-inline-start:-6%}.hv-c2{bottom:10%;inset-inline-end:-5%;animation-delay:-2s}.hv-c2 i{background:#e8f6ee;color:#1f9d63}.hv-c3{bottom:34%;inset-inline-start:-8%;animation-delay:-4s}.hv-c3 i{background:#fdf1dc;color:#c78a12}
-@keyframes hvf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-@media(prefers-reduced-motion:reduce){.hv-c{animation:none}}
-@media(max-width:900px){.hv-c{min-width:0;padding:.5rem .7rem}.hv-c3{display:none}.hv-c1{inset-inline-start:2%;top:-6%}.hv-c2{inset-inline-end:2%;bottom:-6%}.hv-c small{display:none}}
 </style>
 <script>
 /* TikTok Pixel — loads only after the visitor accepts measurement cookies */
@@ -652,31 +642,73 @@ try{ if(localStorage.getItem('hwkm_consent')==='granted') window.hwkmLoadTikTok(
 </style><style>@media(min-width:901px){nav{padding:0 2rem}.nav-links{gap:1.25rem}.nav-links a{white-space:nowrap;font-size:.88rem}.nav-platform,.nav-cta{padding:8px 14px!important}.nav-logo img{height:44px}}@media(min-width:901px) and (max-width:1180px){nav{padding:0 1rem}.nav-links{gap:.75rem}.nav-links a{font-size:.8rem}.nav-platform,.nav-cta{padding:7px 10px!important}}</style>
 <style>#hero{min-height:auto;padding:112px 0 64px}.hero-content{grid-template-columns:1fr!important;max-width:1100px;text-align:center;gap:2.5rem}.hero-sub{max-width:780px;margin-left:auto;margin-right:auto}.hero-btns{justify-content:center}.hero-visual{display:block!important;width:100%}.hero-logo-wrap{width:100%!important;height:auto!important;max-width:1000px;margin:0 auto;padding:10px;border-radius:18px;display:block}.hero-logo-wrap img{width:100%!important;height:auto!important;border-radius:10px;object-fit:contain;display:block}@media(max-width:900px){.hero-content{padding:0 1rem!important}.hero-logo-wrap{padding:6px;border-radius:12px}}</style>
 <style>.iv-more{text-align:center;margin:1.4rem 0 0}.iv-more a{color:#fff;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,.45);padding:.6rem 1.3rem;border-radius:999px;display:inline-block;transition:all .2s}.iv-more a:hover{background:var(--gold);color:var(--dark);border-color:var(--gold)}.seo-about ul.sol{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}.seo-about ul.sol li{margin:0;background:var(--offwhite,#f5f8fd);border:1px solid #e8eef8;border-radius:14px;padding:1rem 1.1rem;line-height:1.8;transition:all .2s}.seo-about ul.sol li:hover{border-color:var(--gold);box-shadow:0 8px 22px rgba(13,36,71,.1);transform:translateY(-2px)}@media(max-width:700px){.seo-about ul.sol{grid-template-columns:1fr}}</style>
-<style id="navfix">@media(max-width:900px){nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.nav-links{height:100vh;height:100dvh}}</style><style>@media(min-width:1500px){.container{max-width:1400px}.hero-content{max-width:1300px}.hero-logo-wrap{max-width:1200px}.hero-sub{max-width:900px}}</style></head>
+<style id="hv-css">/* بطاقات واجهة عائمة فوق لقطة المنصة (أسلوب المنصات العالمية) */
+.hero-title span:first-child{color:#fff}
+.hv{position:relative}
+.hv-c{position:absolute;z-index:3;background:#fff;color:#0D2447;border-radius:16px;padding:.7rem 1rem;display:flex;align-items:center;gap:.7rem;box-shadow:0 18px 40px rgba(5,15,35,.35);min-width:190px;animation:hvf 6s ease-in-out infinite}
+.hv-c i{flex:0 0 36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#0D2447,#1e4d8c);color:#D4AF37}
+.hv-c b{display:block;font-size:.86rem;font-weight:900;line-height:1.4}.hv-c small{display:block;font-size:.76rem;color:#5b6b85;font-weight:600;line-height:1.5}
+.hv-c1{top:8%;inset-inline-start:-6%}.hv-c2{bottom:10%;inset-inline-end:-5%;animation-delay:-2s}.hv-c2 i{background:#e8f6ee;color:#1f9d63}.hv-c3{bottom:34%;inset-inline-start:-8%;animation-delay:-4s}.hv-c3 i{background:#fdf1dc;color:#c78a12}
+@keyframes hvf{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.hv-c{animation:none}}
+@media(max-width:900px){.hv-c{min-width:0;padding:.5rem .7rem}.hv-c3{display:none}.hv-c1{inset-inline-start:2%;top:-6%}.hv-c2{inset-inline-end:2%;bottom:-6%}.hv-c small{display:none}}
+</style><style id="navfix">@media(max-width:900px){nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.nav-links{height:100vh;height:100dvh}}</style><style>@media(min-width:1500px){.container{max-width:1400px}.hero-content{max-width:1300px}.hero-logo-wrap{max-width:1200px}.hero-sub{max-width:900px}}</style><style id="hx-css">
+/* قائمة موحّدة وهادئة لكل الصفحات */
+nav#nb.hx{position:fixed;top:0;right:0;left:0;z-index:1000;height:72px;padding:0 max(1.2rem,calc((100% - 1240px)/2));display:flex;align-items:center;gap:2rem;background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid #e6ecf5;box-shadow:0 6px 24px rgba(13,36,71,.05)}
+nav#nb.hx .nav-logo{display:flex;align-items:center;flex:0 0 auto}
+nav#nb.hx .nav-logo img{height:44px;width:44px;border-radius:10px}
+.hx-links{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:.25rem;flex:1;justify-content:center}
+.hx-links a{position:relative;display:block;padding:.5rem .85rem;color:#33476b;text-decoration:none;font-size:.95rem;font-weight:600;border-radius:10px;transition:color .2s,background .2s}
+.hx-links a:hover{color:#0D2447;background:#f1f5fb}
+.hx-links a[aria-current="page"]{color:#0D2447;font-weight:800}
+.hx-links a[aria-current="page"]::after{content:"";position:absolute;inset-inline:.85rem;bottom:2px;height:3px;border-radius:3px;background:#B8972A}
+.hx-end{display:flex;align-items:center;gap:.6rem;flex:0 0 auto}
+.hx-try{background:#0D2447;color:#fff!important;text-decoration:none;font-weight:800;font-size:.92rem;padding:.65rem 1.2rem;border-radius:12px;transition:background .2s,transform .2s;white-space:nowrap}
+.hx-try:hover{background:#17386b;transform:translateY(-1px)}
+.hx-lang{color:#33476b!important;text-decoration:none;font-weight:800;font-size:.85rem;border:1.5px solid #d5deee;border-radius:10px;padding:.5rem .75rem}
+.hx-lang:hover{border-color:#B8972A}
+.hx-burger{display:none;width:44px;height:44px;border:1.5px solid #d5deee;border-radius:12px;background:#fff;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.hx-burger span{display:block;width:20px;height:2px;border-radius:2px;background:#0D2447;transition:transform .25s,opacity .2s}
+.hx-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}.hx-burger.open span:nth-child(2){opacity:0}.hx-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hx-ov{display:none;position:fixed;inset:72px 0 0 0;background:rgba(10,22,40,.45);z-index:998}
+.hx-ov.open{display:block}
+.hx-drawer{display:none}
+@media(max-width:1020px){
+ nav#nb.hx{gap:.8rem;justify-content:space-between}
+ .hx-links{display:none}.hx-burger{display:flex;order:3}.hx-end{order:2;margin-inline-start:auto}.hx-try{padding:.55rem .9rem;font-size:.85rem}
+ .hx-drawer{display:block;position:fixed;top:72px;right:0;left:0;z-index:999;background:#fff;border-bottom:1px solid #e6ecf5;box-shadow:0 20px 40px rgba(13,36,71,.15);max-height:0;overflow:hidden;transition:max-height .3s ease}
+ .hx-drawer.open{max-height:calc(100vh - 72px);overflow:auto}
+ .hx-drawer ul{list-style:none;margin:0;padding:.6rem 1rem 1rem}
+ .hx-drawer a{display:flex;align-items:center;justify-content:space-between;padding:1rem .6rem;color:#0D2447;text-decoration:none;font-weight:700;font-size:1.05rem;border-bottom:1px solid #eef2f8}
+ .hx-drawer a[aria-current="page"]{color:#8A6A22}
+ .hx-drawer a[aria-current="page"]::after{content:"";width:8px;height:8px;border-radius:50%;background:#B8972A}
+}
+@media(max-width:480px){.hx-try{display:none}.hx-end{margin-inline-start:auto}}
+/* زر واتساب ثابت */
+.hx-wa{position:fixed;bottom:18px;left:18px;z-index:900;width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25);transition:transform .2s}
+html[dir=ltr] .hx-wa{left:auto;right:18px}
+.hx-wa:hover{transform:scale(1.07)}
+@media(max-width:700px){table{display:block;max-width:100%;overflow-x:auto}}
+@media print{nav#nb.hx,.hx-wa,.hx-drawer,.hx-ov{display:none}}
+</style></head>
 <body>
 <script>(function(){var m={"#about": "/about/", "#vision": "/about/#vision", "#partners": "/about/#partners", "#services": "/services/", "#advantages": "/why-hwkm/", "#clients-live": "/tadawul-pulse/", "#faq": "/faq/", "#blog": "/blog/", "#contact": "/contact/"};var h=location.hash;if(m[h]){location.replace(m[h])}})();</script>
 
 <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
 <!-- NAV -->
-<nav id="nb">
+<nav class="hx" id="nb">
 <a class="nav-logo" href="/">
 <img alt="حوكم HWKM — منصة الحوكمة المؤسسية" height="48" src="/assets/logo-96.webp" width="48"/>
 </a>
-<ul class="nav-links"><li><a href="/">الرئيسية</a></li>
-<li><a href="/about/">من نحن</a></li>
-<li><a href="/services/">خدماتنا</a></li><li><a href="/entities/">لمن نخدم</a></li><li><a href="/packages/">الباقات</a></li>
-<li><a href="/#why-hwkm">مميزاتنا</a></li>
-<li><a href="/tadawul-pulse/">نبض تداول</a></li>
-<li><a href="/faq/">الأسئلة الشائعة</a></li>
-<li><a href="/blog/">المدونة</a></li>
-<li><a class="nav-platform" href="https://gov.hwkm.net/?mode=signup" onclick="if(window.ttq){ttq.track('Lead',{content_name:'Try_Platform_Direct_Signup'})}" rel="noopener" target="_blank">الفترة التجريبية</a></li>
-<li><a class="nav-cta" href="https://wa.me/966509015864?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%B5%D8%A9%20%D8%AD%D9%88%D9%83%D9%85" onclick="if(window.ttq){ttq.track('Contact',{content_name:'WhatsApp_Nav'})}" rel="noopener" target="_blank">واتساب</a></li>
-<li><a class="lang-btn" href="/en/" hreflang="en" lang="en">EN</a></li></ul>
-<button aria-expanded="false" aria-label="القائمة" class="hamburger" id="hamburgerBtn" onclick="toggleMobileMenu()">
-<span></span><span></span><span></span>
-</button>
+<ul class="hx-links"><li><a href="/">الرئيسية</a></li><li><a href="/services/">خدماتنا</a></li><li><a href="/entities/">لمن نخدم</a></li><li><a href="/packages/">الباقات</a></li><li><a href="/about/">من نحن</a></li><li><a href="/blog/">المدونة</a></li><li><a href="/faq/">الأسئلة الشائعة</a></li></ul>
+<div class="hx-end"><a class="hx-try" href="https://gov.hwkm.net/?mode=signup" onclick="if(window.ttq){ttq.track('Lead',{content_name:'Try_Platform_Direct_Signup'})}" rel="noopener" target="_blank">ابدأ فترتك التجريبية</a><a class="hx-lang" href="/en/" hreflang="en" lang="en">EN</a></div>
+<button aria-expanded="false" aria-label="القائمة" class="hx-burger" id="hxBurger"><span></span><span></span><span></span></button>
 </nav>
-<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+<div class="hx-drawer" id="hxDrawer"><ul><li><a href="/">الرئيسية</a></li><li><a href="/services/">خدماتنا</a></li><li><a href="/entities/">لمن نخدم</a></li><li><a href="/packages/">الباقات</a></li><li><a href="/about/">من نحن</a></li><li><a href="/blog/">المدونة</a></li><li><a href="/faq/">الأسئلة الشائعة</a></li><li><a href="/contact/">تواصل معنا</a></li></ul></div><div class="hx-ov" id="hxOv"></div>
+<div class="hx-drawer" id="hxDrawer"><ul><li><a href="/">الرئيسية</a></li><li><a href="/services/">خدماتنا</a></li><li><a href="/entities/">لمن نخدم</a></li><li><a href="/packages/">الباقات</a></li><li><a href="/about/">من نحن</a></li><li><a href="/blog/">المدونة</a></li><li><a href="/faq/">الأسئلة الشائعة</a></li><li><a href="/contact/">تواصل معنا</a></li></ul></div><div class="hx-ov" id="hxOv"></div>
+<div class="hx-drawer" id="hxDrawer"><ul><li><a href="/">الرئيسية</a></li><li><a href="/services/">خدماتنا</a></li><li><a href="/entities/">لمن نخدم</a></li><li><a href="/packages/">الباقات</a></li><li><a href="/about/">من نحن</a></li><li><a href="/blog/">المدونة</a></li><li><a href="/faq/">الأسئلة الشائعة</a></li><li><a href="/contact/">تواصل معنا</a></li></ul></div><div class="hx-ov" id="hxOv"></div>
+<div class="hx-drawer" id="hxDrawer"><ul><li><a href="/">الرئيسية</a></li><li><a href="/services/">خدماتنا</a></li><li><a href="/entities/">لمن نخدم</a></li><li><a href="/packages/">الباقات</a></li><li><a href="/about/">من نحن</a></li><li><a href="/blog/">المدونة</a></li><li><a href="/faq/">الأسئلة الشائعة</a></li><li><a href="/contact/">تواصل معنا</a></li></ul></div><div class="hx-ov" id="hxOv"></div>
+
 <main id="main">
 <!-- HERO -->
 <section id="hero">
@@ -1071,5 +1103,5 @@ document.addEventListener('DOMContentLoaded', function(){
 <!-- Gabster AI chat widget — loaded last, right before </body>, so it never blocks or delays
      the page's own content from rendering first. -->
 <script async="" data-embed-type="widget" data-gabster-widget="" src="https://widget.gabster.ai/loader?cbid=6aa7ceeb57bffe177eb1ba92"></script>
-</body>
+<a class="hx-wa" href="https://wa.me/966509015864?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%B5%D8%A9%20%D8%AD%D9%88%D9%83%D9%85" aria-label="تواصل عبر واتساب" onclick="if(window.ttq){ttq.track('Contact',{content_name:'WhatsApp_Float'})}" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.4 1.3-1.93 1.35-.5.05-1.03.25-3.46-.72-2.93-1.17-4.8-4.15-4.94-4.34-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.45.29.14.46.12.63-.07.17-.19.72-.84.92-1.13.19-.29.38-.24.63-.14.26.09 1.65.78 1.93.92.29.14.48.22.55.34.07.13.07.72-.17 1.4z"/></svg></a><script id="hx-js">(function(){var p=location.pathname.replace(/index\.html$/,'');var en=p.indexOf('/en/')==0||p=='/en';var q=en?p.replace(/^\/en/,''):p;var best=null,bl=0;document.querySelectorAll('.hx-links a,.hx-drawer a').forEach(function(a){var h=a.getAttribute('href');if(h.indexOf('/')!==0||h.indexOf('#')>-1)return;var c=en?h.replace(/^\/en/,''):h;var m=(c=='/'?q=='/':q.indexOf(c)==0);if(m&&c.length>bl){bl=c.length;best=c}});document.querySelectorAll('.hx-links a,.hx-drawer a').forEach(function(a){var h=a.getAttribute('href');var c=en?h.replace(/^\/en/,''):h;if(c===best)a.setAttribute('aria-current','page')});var b=document.getElementById('hxBurger'),d=document.getElementById('hxDrawer'),o=document.getElementById('hxOv');function s(x){b.classList.toggle('open',x);d.classList.toggle('open',x);o.classList.toggle('open',x);b.setAttribute('aria-expanded',x?'true':'false')}b.addEventListener('click',function(){s(!d.classList.contains('open'))});o.addEventListener('click',function(){s(false)});d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){s(false)})});document.addEventListener('keydown',function(e){if(e.key==='Escape')s(false)})})();</script></body>
 </html>
