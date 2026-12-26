@@ -732,7 +732,31 @@ html[dir=ltr] .hx-wa{left:auto;right:18px}
 .ec-ent .ec-h{text-align:center;margin-inline:auto}
 @media(max-width:1100px){.ec-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.ec-ent{padding-inline:14px!important}.ec-grid{grid-template-columns:1fr}.ec-h h2{font-size:1.6rem}}
-</style><style id="hme-css">.hme{background:#f6f8fc;padding:70px 0}.hme .container{max-width:1240px}</style></head>
+</style><style id="hme-css">.hme{background:#f6f8fc;padding:70px 0}.hme .container{max-width:1240px}</style><style id="dm-css">
+.dm{max-width:1040px;margin:0 auto;border-radius:20px;overflow:hidden;background:#fff;border:1px solid rgba(255,255,255,.18);box-shadow:0 40px 90px rgba(3,10,28,.55),0 0 0 6px rgba(255,255,255,.06);text-align:start;color:#0D2447}
+.dm-bar{display:flex;align-items:center;gap:7px;background:#e9eef7;padding:11px 16px;direction:ltr}
+.dm-bar i{width:11px;height:11px;border-radius:50%;background:#c3cde0}.dm-bar i:nth-child(1){background:#f0837b}.dm-bar i:nth-child(2){background:#f2c35b}.dm-bar i:nth-child(3){background:#6fcf97}
+.dm-bar span{margin:0 auto;background:#fff;border-radius:99px;padding:3px 40px;font-size:12px;color:#6b7a95}
+.dm-body{display:grid;grid-template-columns:210px 1fr;direction:rtl;min-height:430px;background:#f4f7fc}
+.dm-side{background:#0D2447;padding:18px 14px;display:flex;flex-direction:column;gap:6px}
+.dm-lg{display:flex;align-items:center;gap:9px;color:#fff;font-weight:900;font-size:17px;margin-bottom:12px}.dm-lg b{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#B8972A,#e6c869);display:grid;place-items:center;color:#0D2447;font-size:15px}
+.dm-side a{color:#b9c6e0;font-size:13.5px;padding:9px 11px;border-radius:10px;display:flex;align-items:center;gap:9px;font-weight:700;text-decoration:none;pointer-events:none}.dm-side a::before{content:"";width:7px;height:7px;border-radius:50%;background:#4b6697}
+.dm-side a.on{background:rgba(230,200,105,.16);color:#fff}.dm-side a.on::before{background:#e6c869}
+.dm-main{padding:20px;display:grid;gap:14px;align-content:start}
+.dm-hd{background:linear-gradient(135deg,#0D2447,#1d4380);color:#fff;border-radius:14px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dm-hd small{color:#b9c6e0;font-size:12.5px;display:block}.dm-hd h4{margin:2px 0 0;font-size:19px;font-weight:900}
+.dm-pill{background:rgba(230,200,105,.18);color:#e6c869;border-radius:99px;padding:5px 13px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.dm-k{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.dm-kc{background:#fff;border-radius:14px;padding:14px 16px;border-top:4px solid var(--c);box-shadow:0 4px 14px rgba(13,36,71,.06)}
+.dm-kc small{display:block;color:#5b6b85;font-size:12.5px;font-weight:700}.dm-kc b{display:block;font-size:28px;font-weight:900;margin-top:4px;color:var(--c)}
+.dm-r{display:grid;grid-template-columns:1.1fr 1fr;gap:12px}
+.dm-p{background:#fff;border-radius:14px;padding:15px 17px;box-shadow:0 4px 14px rgba(13,36,71,.06)}
+.dm-p h5{margin:0 0 11px;font-size:14px;font-weight:900}
+.dm-pr{margin-bottom:11px}.dm-pr div{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:5px}.dm-pr s{display:block;height:7px;border-radius:9px;background:#e8eef8;text-decoration:none;position:relative;overflow:hidden}.dm-pr s::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:linear-gradient(90deg,#B8972A,#e6c869);border-radius:9px}[dir=rtl] .dm-pr s::after{inset:0 0 0 auto}
+.dm-m{display:flex;align-items:center;gap:11px;padding:8px 0;border-bottom:1px dashed #e3e9f4;font-size:13px;font-weight:700}.dm-m:last-child{border:0}.dm-m i{flex:0 0 34px;height:34px;border-radius:10px;background:#eef3fb;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:900;color:#0D2447;line-height:1.1;text-align:center}.dm-m small{display:block;color:#7a8aa6;font-weight:600;font-size:11.5px}
+.dm-note{text-align:center;color:#9fb0cf;font-size:12.5px;margin:12px 0 0}
+@media(max-width:900px){.dm-body{grid-template-columns:1fr}.dm-side{display:none}.dm-k{grid-template-columns:repeat(2,1fr)}.dm-r{grid-template-columns:1fr}.dm-body{min-height:0}.dm-hd h4{font-size:16px}.dm-main{padding:14px}}
+</style><style id="hv-off">.hv-c{display:none!important}</style></head>
 <body>
 <script>(function(){var m={"#about": "/about/", "#vision": "/about/#vision", "#partners": "/about/#partners", "#services": "/services/", "#advantages": "/why-hwkm/", "#clients-live": "/tadawul-pulse/", "#faq": "/faq/", "#blog": "/blog/", "#contact": "/contact/"};var h=location.hash;if(m[h]){location.replace(m[h])}})();</script>
 
@@ -763,14 +787,12 @@ html[dir=ltr] .hx-wa{left:auto;right:18px}
 </div>
 </div>
 <div class="hero-visual"><div class="hv"><div class="hv-c hv-c1" aria-hidden="true"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v3M17 3v3M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg></i><div><b>اجتماع مجلس الإدارة</b><small>جدول الأعمال جاهز والدعوات أُرسلت</small></div></div><div class="hv-c hv-c2" aria-hidden="true"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div><b>محضر الاجتماع</b><small>وُقّع إلكترونيًا</small></div></div><div class="hv-c hv-c3" aria-hidden="true"><i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16v-5a6 6 0 10-12 0v5l-2 2h16l-2-2zM10 20a2 2 0 004 0"/></svg></i><div><b>تنبيه امتثال</b><small>التزام يحين موعده خلال ١٤ يومًا</small></div></div>
-<div class="hero-logo-wrap" style="overflow:hidden;padding:0;background:transparent;border:2px solid rgba(184,151,42,.4)">
-<picture><source srcset="/assets/platform-dashboard.webp?v=2" type="image/webp"><img alt="لوحة التحكم الرئيسية في منصة حوكم للحوكمة والمخاطر والامتثال" decoding="async" fetchpriority="high" height="723" src="/assets/platform-dashboard.jpg?v=2" width="1400"/></source></picture>
-</div></div>
+<div class="dm-wrap"><div class="dm" role="img" aria-label="لوحة التحكم"><div class="dm-bar"><i></i><i></i><i></i><span>gov.hwkm.net</span></div><div class="dm-body"><div class="dm-side"><div class="dm-lg"><b>ح</b>HWKM</div><a class="on">لوحة التحكم</a><a>الحوكمة المؤسسية</a><a>الاجتماعات والتصويت</a><a>الرقابة والمخاطر</a><a>الأرشفة والوثائق</a></div><div class="dm-main"><div class="dm-hd"><div><small>مساء الخير</small><h4>شركة نموذجية للتجارة</h4></div><span class="dm-pill">فعّالة الحوكمة ٨٦٪</span></div><div class="dm-k"><div class="dm-kc" style="--c:#2f6bd6"><small>اجتماعات هذا الربع</small><b>٤</b></div><div class="dm-kc" style="--c:#B8972A"><small>محاضر معتمدة</small><b>١٢</b></div><div class="dm-kc" style="--c:#1f9d63"><small>نسبة الامتثال</small><b>٨٦٪</b></div><div class="dm-kc" style="--c:#d9534f"><small>مخاطر مفتوحة</small><b>٣</b></div></div><div class="dm-r"><div class="dm-p"><h5>تقدّم الإنجاز</h5><div class="dm-pr"><div><span>سياسات معتمدة</span><span>٦ من ٧</span></div><s style="--w:86%"></s></div><div class="dm-pr"><div><span>وثائق موقّعة</span><span>١٨ من ٢٢</span></div><s style="--w:82%"></s></div><div class="dm-pr"><div><span>بنود امتثال ملتزمة</span><span>٢٦ من ٣٠</span></div><s style="--w:87%"></s></div></div><div class="dm-p"><h5>الاجتماعات القادمة</h5><div class="dm-m"><i>٢٨<br>ديس</i><div>اجتماع مجلس الإدارة<small>الأحد · جدول الأعمال جاهز</small></div></div><div class="dm-m"><i>٣٠<br>ديس</i><div>اجتماع لجنة المراجعة<small>الثلاثاء · الدعوات مُرسلة</small></div></div><div class="dm-m"><i>٤<br>يناير</i><div>الجمعية العامة<small>الأحد · التصويت الإلكتروني</small></div></div></div></div></div></div></div><p class="dm-note">صورة توضيحية لواجهة المنصة، والبيانات المعروضة للتوضيح فقط.</p></div></div>
 </div>
 </div>
 </section>
 <!-- ABOUT -->
-<section id="intro-video" style="background:linear-gradient(180deg,var(--dark) 0%,var(--blue) 100%);padding:70px 0">
+<section id="intro-video" hidden style="display:none;background:linear-gradient(180deg,var(--dark) 0%,var(--blue) 100%);padding:70px 0">
 <div class="container" style="max-width:980px">
 <div class="iv-frame reveal">
 <video height="478" id="introVideo" loop="" muted="" onerror="document.getElementById('ivFallback').style.display='flex';this.style.display='none';document.getElementById('ivMuteBtn').style.display='none'" playsinline="" poster="/assets/intro-poster.webp" preload="none" width="848">
